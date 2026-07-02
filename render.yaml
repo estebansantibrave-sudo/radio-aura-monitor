@@ -1,0 +1,7 @@
+services:
+  - type: cron
+    name: radio-aura-monitor
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python radio_monitor.py
+    schedule: "*/5 * * * *"  # Ejecuta cada 5 minutos
